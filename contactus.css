@@ -1,0 +1,79 @@
+form.contactpage {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 4rem;
+    border-radius: 1rem;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    margin: 6rem auto;
+    max-width: 800px;
+}
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem;
+}
+
+label {
+    font-size: 1.6rem;
+    color: #fff;
+    font-weight: 600;
+}
+
+input.box,
+input.cbox,
+textarea.cbox {
+    font-size: 1.5rem;
+    width: 100%;
+    padding: 1rem;
+    border-radius: 0.8rem;
+    border: 1.5px solid rgb(212, 30, 115);
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+textarea.cbox {
+    resize: vertical;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.btn {
+    margin-left: 0 !important;
+    font-size: 1.5rem;
+    padding: 1rem 2.5rem;
+    background: #333;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #e09dc3;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    form.contactpage {
+        padding: 2rem;
+    }
+
+    label, .btn {
+        font-size: 1.4rem;
+    }
+
+    input.box, input.cbox, textarea.cbox {
+        font-size: 1.4rem;
+    }
+
+    .pinfo, .pcontact, .message {
+        margin-left: 0;
+        text-align: center;
+    }
+}

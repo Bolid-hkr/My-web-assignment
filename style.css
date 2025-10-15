@@ -1,0 +1,663 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+
+*{
+    margin:0; padding:0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+    text-transform: capitalize;
+}
+
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top:96px;
+    overflow-x: hidden;
+}
+
+section{
+    padding:2rem 9%;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.heading{
+    text-align: center;
+    font-size: 4rem;
+    color:#333;
+    padding: 1rem;
+    margin: 2rem 0;
+    background: rgba(255, 51, 153, .05);
+}
+
+.heading span{
+    color: deeppink;
+}
+
+.btn{
+    display: inline-block;
+    border-radius: 5rem;
+    background: #333;
+    color:#fff;
+    padding: 1rem 3.5rem;
+    cursor: pointer;
+}
+
+.fa-bars{
+    display: none;
+}
+
+.btn:hover{
+    background: #e09dc3;
+    text-decoration: none;
+}
+
+.header{
+    position: fixed;
+    top:0; left:0; right:0;
+    background-color:antiquewhite;
+    padding:0.5rem 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+html::-webkit-scrollbar{
+    width: .8rem;
+}
+
+
+.header .logoname{
+    font-size: 2.0rem;
+    color:#e09dc3;
+    font-weight: bolder;
+    display: flex;
+    align-items: center;
+}
+
+.header .content a{
+    font-size: 1.5rem;
+    padding: 0 1.5rem;
+    color:lightslategrey;
+    margin-left: 0;
+}
+.header .content a:hover{
+    color: #e09dc3;
+}
+
+.header .icon a{
+    font-size: 2.5rem;
+    color:#d53690;
+    margin-left: 2rem;
+}
+.header .icon a:hover{
+    color:#e09dc3;
+}
+
+
+
+
+.header #option{
+    display:none;
+}
+.header .fa-bars{
+    font-size: 3rem;
+    color:#333;
+    border-radius: 5rem;
+    padding: 5rem 1.5rem;
+    cursor: pointer;
+    border:1 rem solid rgba(0,0,0,.3);
+    display:none;
+}
+
+.cart-container {
+    position: relative;
+    display: inline-block;
+    margin-left: 15px;
+}
+
+.cart-link {
+    color: #333;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.cart-count {
+    font-weight: bold;
+    margin-left: 5px;
+    color: black;
+    font-size: 2px;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background:url(images/background/back1.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.home .homecontent{
+    max-width: 50rem;
+}
+
+.home .homecontent h3{
+    font-size: 6rem;
+    color: #333;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.home .homecontent span{
+    font-size: 3.5rem;
+    color: #333;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.home .homecontent p{
+    font-size: 1.5rem;
+    color: #333;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.aboutus .row{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    padding: 2rem 0;
+    padding-bottom: 3rem;
+}
+
+.aboutus .row .video{
+    flex: 1 1 40rem;
+    position: relative;
+}
+
+.aboutus .row .video video{
+    width: 100%;
+    border: 1.5rem 1rem rgba(0,0,0,.1);
+    border-radius: 5rem;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+}
+
+.aboutus .row .video h2{
+    position: absolute;
+    top: 50%;transform: translateY(-50%);
+    font-size: 3rem;
+    background:#fff;
+    width: 100%;
+    padding: 1rem 2rem;
+    text-align: center;
+    mix-blend-mode: screen;
+}
+
+.aboutus .row .content{
+    flex:1 1 40rem; 
+}
+
+.aboutus .row .content h3{
+    font-size: 3rem;
+    color:#333;
+}
+
+.aboutus .row .content p{
+    font-size: 1.5rem;
+    color:#999;
+    padding: 5rem 0;
+    padding-top: 1rem;
+    line-height: 1.5;
+}
+
+.products .boxvalue{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.products .boxvalue .box{
+    flex:1 1 30rem;
+    box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+    border-radius: .5rem;
+    border: 1rem solid rgba(0,0,0,.1);
+    position: relative;
+}
+
+.products .boxvalue .box .image{
+    position: relative;
+    text-align: center;
+    padding-top: 2rem;
+    overflow: hidden;
+}
+
+.products .boxvalue .box .image img{
+    height: 25rem;
+    transition: .5s ease;
+    border-radius: 10px;
+}
+
+.products .boxvalue .box:hover .image img:hover{
+    transform: scale(1.1);
+}
+
+.products .boxvalue .box .image .icon{
+    position: absolute;
+    bottom: -7rem;left: 0;right: 0;
+    display: flex;
+}
+
+.products .boxvalue .box .image .icon a{
+    height: 5rem;
+    line-height: 5rem;
+    font-size: 2rem;
+    width: 50%;
+    background-color:plum ;
+    color: #fff;
+}
+
+.products .boxvalue .box .image .icon .cart-btn{
+    border-left: .1rem solid #fff7;
+    border-right: .1rem solid #fff7;
+    width: 100%;
+}
+
+.products .boxvalue .box .image .icon a:hover{
+    background: #333;
+    transform: scale(1.04)ease;
+}
+
+.products .boxvalue .box .cakecontent{
+    padding: 2rem;
+    text-align: center;
+}
+
+.products .boxvalue .box .cakecontent h2{
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.products .boxvalue .box .cakecontent .price{
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: bolder;
+    padding-top: 1rem;
+}
+
+.cakecontent {
+    text-align: center;
+    padding: 10px;
+}
+
+.cart-btn add-to-cart{
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #333;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.cart-btn add-to-cart:hover {
+    background-color: #e09dc3;
+    text-decoration: none;
+}
+
+.cart-btn.adding {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+
+.contact {
+    text-align: center;
+    padding: 20px;
+}
+
+.btncontact {
+    display: inline-block;
+    color: #333;
+    background-color: #333; /* Coral color or your theme color */
+    color: white;
+    padding: 12px 24px;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btncontact:hover {
+    background-color: #e09dc3; /* Darker shade on hover */
+    text-decoration: none;
+}
+
+
+
+.contact-container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.contact-left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 20px;
+}
+
+.contact-left-title h2{
+    font-weight: 600;
+    color: #a363aa;
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+.contact-left-title hr{
+    border: none;
+    width: 120px;
+    height: 5px;
+    background-color: #a363aa;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.footer .boxvalue{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.3rem;
+}
+
+.footer .boxvalue .box{
+    flex: 1 1 25rem;
+    color: #333;
+    font-size: 2.5rem;
+    padding: 1rem 0;
+}
+
+.footer .boxvalue .box a{
+    display: block;
+    color: #666;
+    font-size: 1.5rem;
+    padding: 1rem 0;
+}
+
+.footer .boxvalue .box a:hover{
+    color: #ba4b84;
+    text-decoration: underline;
+}
+
+.footer .credit{
+    text-align: center;
+    padding:0.5rem ;
+    padding-top: 2.5rem;
+    font-size: 1.5rem;
+    color: #333;
+    border-top: .1rem solid rgba(0,0,0,.1);
+}
+
+.footer .credit span{
+    color: crimson;
+    size:75px;
+}
+
+
+
+/* Fix for cart button */
+.cart-btn {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #333;
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.cart-btn:hover {
+    background-color: #e09dc3 !important;
+    color: white;
+}
+
+/* Fix for contact button */
+.btncontact {
+    display: inline-block;
+    background-color: #333;
+    color: white;
+    padding: 12px 24px;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btncontact:hover {
+    background-color: #e09dc3 !important;
+    color: white;
+    text-decoration: none;
+}
+
+
+
+/* Hamburger menu button styles */
+.menu-toggle {
+    display: none; /* Hidden by default on desktop */
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1000;
+  }
+  
+  .hamburger {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background: #333;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+  }
+  
+  /* Mobile menu styles */
+  .sidebar {
+    transition: transform 0.3s ease;
+  }
+  
+  /* Active state for when menu is open */
+  .menu-toggle.active .hamburger:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+  
+  .menu-toggle.active .hamburger:nth-child(2) {
+    opacity: 0;
+  }
+  
+  .menu-toggle.active .hamburger:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+  }
+
+
+
+/* Base styles for all screens */
+/* (Your existing desktop styles should go here) */
+
+/* Tablet styles (991px and below) */
+@media (max-width: 991px) {
+    html {
+        font-size: 55%;
+    }
+    
+    header {
+        padding: 1.5rem;
+    }
+    
+    section {
+        padding: 1.5rem;
+    }
+    
+    .home {
+        background-position: left;
+        background-size: cover;
+    }
+    
+    /* Adjust navigation for tablets */
+    .header .navbar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 80%;
+        height: 100vh;
+        background: #fff;
+        z-index: 1000;
+        transition: all 0.5s ease;
+    }
+    
+    .header .navbar.active {
+        left: 0;
+    }
+    
+    .header .navbar a {
+        display: block;
+        margin: 1.5rem 0;
+        padding: 1rem;
+        font-size: 2rem;
+        border-bottom: 1px solid #eee;
+    }
+}
+
+/* Mobile styles (768px and below) */
+@media (max-width: 768px) {
+    html {
+        font-size: 50%;
+    }
+    
+    /* Mobile menu toggle button */
+    .fa-bars {
+        display: inline-block;
+        font-size: 2.5rem;
+        cursor: pointer;
+        z-index: 1001;
+    }
+    
+    /* Adjust header content */
+    .header .content {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 80%;
+        height: 100vh;
+        background: #fff;
+        z-index: 1000;
+        transition: all 0.5s ease;
+    }
+    
+    .header .content.active {
+        left: 0;
+    }
+    
+    .header .content a {
+        display: block;
+        margin: 1.5rem 0;
+        padding: 1rem;
+        font-size: 2rem;
+        border-bottom: 1px solid #eee;
+    }
+    
+    /* Adjust body spacing */
+    body {
+        margin: 0;
+        width: 100%;
+        overflow-x: hidden;
+    }
+    
+    /* Home section adjustments */
+    .home .content h3 {
+        font-size: 4rem;
+    }
+    
+    .home .content p {
+        font-size: 1.7rem;
+    }
+}
+
+/* Small mobile devices (450px and below) */
+@media (max-width: 450px) {
+    html {
+        font-size: 45%;
+    }
+    
+    .heading {
+        font-size: 3rem;
+    }
+    
+    /* Adjust form elements */
+    .form-box {
+        width: 90%;
+    }
+    
+    /* Adjust product cards */
+    .box-container .box {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 768px) {
+    /* Show the hamburger button on mobile */
+    .menu-toggle {
+      display: block;
+      position: fixed;
+      top: 15px;
+      right: 15px;
+    }
+    
+    /* Style your sidebar for mobile */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -250px; /* Hide off-screen by default */
+      width: 250px;
+      height: 100vh;
+      background: #fff;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+      z-index: 999;
+      padding-top: 60px;
+    }
+    
+    /* When menu is active (open) */
+    .sidebar.active {
+      left: 0;
+    }
+    
+    /* Add overlay when menu is open */
+    .overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+      z-index: 998;
+    }
+    
+    .overlay.active {
+      display: block;
+    }
+  }

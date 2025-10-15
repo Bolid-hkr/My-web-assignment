@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop now</title>
+    <link rel="icon" href="images/logoimages/logo.png">
+    <link rel="stylesheet" href="shopnow.css">
+</head>
+
+<body>
+
+    <div class="background">
+        <section class="form">
+            <br><br><br>
+            <form name="orderpage" method="post" action="contactus.php" class="contactpage">
+                <fieldset class="fieldset1">
+                    <legend class="title">
+                        <h2>Basic info</h2>
+                    </legend>
+                    <br>
+                    <br>
+                    <label for="FName" class="info">Name </label>
+                    <input type="text" id="Name" placeholder="Your Name" class="box" required>
+                    <br>
+                    <br>
+                    <label for="phone" class="info">Phone </label>
+                    <input type="text" id="FName" placeholder="+230 1111-1111" class="box" required>
+                    <br>
+                    <br>
+                    <label for="address" class="info">Address </label>
+                    <textarea type="text" id="address" placeholder="Full Address" class="box" required></textarea>
+                    <br>
+                    <br>
+                    <button type="reset" class="btn">Clear</button>
+                    <br>
+                    <br>
+                </fieldset>
+
+                <fieldset class="fieldset2">
+                    <legend class="title">
+                        <h2>Your Order</h2>
+                    </legend>
+                    <br>
+                    <br>
+                    <label for="option" class="info">Home delivery </label>
+                    <input type="radio" class="option" value="Yes">Yes
+                    <input type="radio" class="option" value="No" checked>No
+                    <br>
+                    <br>
+                    <label for="cake" class="info">Select your type of cake </label>
+                    <select class="select" required>
+                        <optgroup label="Cakes:" class="cake">
+                            <option value="Black Forest">Black-Forest</option>
+                            <option value="Blue Berry CheeseCake">Blue Berry CheeseCake</option>
+                            <option value="Blue velvet">Blue velvet</option>
+                            <option value="Red velvet">Red velvet</option>
+                            <option value="Birthday cake">Birthday cake</option>
+                        </optgroup>
+                    </select>
+                    <br>
+                    <br>
+                    <label for="quantity" class="info">Quantity(1-5) </label>
+                    <select id="quantity" name="quantity">
+                        <option value="r1">1</option>
+                        <option value="r2">2</option>
+                        <option value="r3">3</option>
+                        <option value="r4">4</option>
+                        <option value="r5">5</option>
+                    </select>
+                    <br>
+                    <br>
+                    <br>
+                    <label for="custom" class="info">For custom orders, enter your requirements here: </label>
+                    <br>
+                    <br>
+                    <textarea id="needs" name="needs" rows="10" cols="50" class="message"
+                        placeholder="Enter your requirements"></textarea>
+                    <br>
+                    <br>
+                    <button type="reset" class="btn">Clear</button>
+                    <br>
+                    <br>
+                </fieldset>
+                <br>
+                <br>
+                <br>
+                <button type="submit" class="btn">Submit</button>
+                <br>
+                <br>
+                <br>
+                <br>
+            </form>
+        </section>
+    </div>
+
+</body>
+
+</html>
